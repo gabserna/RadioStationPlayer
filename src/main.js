@@ -1,0 +1,19 @@
+import { createApp } from 'vue'
+import App from './App.vue'
+
+// Vuetify setup
+import 'vuetify/styles'
+import { createVuetify } from 'vuetify'
+import * as components from 'vuetify/components'
+import * as directives from 'vuetify/directives'
+
+// Material Design Icons
+import '@mdi/font/css/materialdesignicons.css'
+
+// Create Vuetify instance
+const vuetify = createVuetify({
+  components,
+  directives,
+})
+
+createApp(App).use(vuetify).mount('#app')
